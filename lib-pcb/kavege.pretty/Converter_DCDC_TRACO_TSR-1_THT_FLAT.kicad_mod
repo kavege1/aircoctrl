@@ -1,0 +1,243 @@
+(footprint "Converter_DCDC_TRACO_TSR-1_THT_FLAT"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "DCDC-Converter, TRACO, TSR 1-xxxx")
+	(tags "DCDC-Converter TRACO TSR-1")
+	(property "Reference" "U2"
+		(at 7.9 -2.22 180)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "2be72b08-4303-4998-9385-2725c6857a5b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TSR_1-2433"
+		(at 1.46 -7.94 180)
+		(layer "F.Fab")
+		(uuid "fd2995c8-6fe1-45d3-b93a-f50a77e45eee")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "Converter_DCDC:Converter_DCDC_TRACO_TSR-1_THT_FLAT"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "52879104-bcbb-4ef6-8236-de75268ea7ba")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "http://www.tracopower.com/products/tsr1.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cd02bde8-6b49-47d9-8d66-eb760622fd05")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "1A step-down regulator module, fixed 3.3V output voltage, 5-36V input voltage, -40°C to +85°C temperature range, TO-220 compatible LM78xx replacement"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8b2ad8f8-1f52-43ef-a210-931b999d665d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -4 -2.6)
+		(end -4 1.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c086a92a-a771-4635-a982-e710105fc682")
+	)
+	(fp_line
+		(start 4 -2.6)
+		(end -4 -2.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0e6be927-b212-45e8-a0fe-e10e3866a0a1")
+	)
+	(fp_line
+		(start 4 -2.6)
+		(end 4 1.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6b34eeae-def0-48cf-908f-2c4b01b40b4b")
+	)
+	(fp_rect
+		(start -6.2 2.2)
+		(end 6.2 13)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill none)
+		(layer "Edge.Cuts")
+		(uuid "7fd34fc9-7624-4c13-a05a-b765b722aa5b")
+	)
+	(fp_line
+		(start -6.4 2)
+		(end -6.4 13.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "248016e1-d226-49fe-a704-e8bc067c2381")
+	)
+	(fp_line
+		(start -6.4 2)
+		(end -4.2 2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "5deafa47-6ae4-4033-96ae-4817dd72014e")
+	)
+	(fp_line
+		(start -6.4 13.2)
+		(end 6.4 13.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "0fae4ca7-7bf5-4feb-bb5c-d8d52f2675b4")
+	)
+	(fp_line
+		(start -4.2 -2.72)
+		(end 4.2 -2.72)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "88cbb677-e3ed-4f22-a743-f7b8143448f3")
+	)
+	(fp_line
+		(start -4.2 2)
+		(end -4.2 -2.72)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "7de40a91-40e9-4545-a764-fac8c203fb84")
+	)
+	(fp_line
+		(start 4.2 -2.72)
+		(end 4.2 2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "3a947865-7958-4d2e-86fa-a8d8f8566a26")
+	)
+	(fp_line
+		(start 4.2 2)
+		(end 6.4 2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "d046fa91-8fb9-4b8f-a43f-cb8649df7949")
+	)
+	(fp_line
+		(start 6.4 2)
+		(end 6.4 13.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "adbff365-1f83-4400-ab56-3a6f01437631")
+	)
+	(fp_rect
+		(start -5.85 2.55)
+		(end 5.85 12.65)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "8984b287-43eb-4b84-9d1d-df3ff78068fc")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.32 -5.61 180)
+		(layer "F.Fab")
+		(uuid "c708bb1e-a465-46e5-b22f-8f07cd068efb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.54 -0.1)
+		(size 1.5 4)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "c278fbaa-6070-43fd-b3bf-e56620a39675")
+	)
+	(pad "2" smd rect
+		(at -0.025 -0.1)
+		(size 1.45 4)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "831873cd-af7e-42a9-a27c-122a10a259e1")
+	)
+	(pad "3" smd rect
+		(at 2.54 -0.1)
+		(size 1.45 4)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "4318798a-1db9-417d-baf0-7988e1b46def")
+	)
+	(model "${KIPRJMOD}/lib-3d/traco-tsr1.step"
+		(offset
+			(xyz 0 -8 1.9)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 180 0 0)
+		)
+	)
+)
