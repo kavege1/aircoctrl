@@ -1,7 +1,8 @@
 # WiFi dongle for Fujitsu AC
 
 This PCB project makes it possible to run the FujitsuAC project on a ESP32-WROOM-32E.
-See https://github.com/Benas09/FujitsuAC for firmware.
+
+Many thanks to https://github.com/Benas09/FujitsuAC for the firmware for this project.
 
 # Images
 
