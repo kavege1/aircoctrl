@@ -18,3 +18,7 @@ Many thanks to https://github.com/Benas09/FujitsuAC for the firmware for this pr
   <img src="/images/01-pcb-3d-front.png" width="45%" />
   <img src="/images/02-pcb-3d-back.png" width="45%" />
 </p>
+
+<p align="center">
+  <img src="/images/05-installed.jpg" width="45%" />
+</p>
